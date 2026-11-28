@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic task planner for Ayooluwatomiwa E Kaiyewu.">
+    <title>Academic Planner | Ayooluwatomiwa E Kaiyewu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">A<span>.</span>K</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html" class="active">Academic Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="planner-page">
+
+        <section class="page-hero planner-hero">
+            <p class="section-eyebrow">STAY ORGANIZED</p>
+            <h1>Academic <span>Planner</span></h1>
+            <p>
+                Plan your academic activities, manage important
+                tasks, and keep track of your progress.
+            </p>
+        </section>
+
+        <section class="planner-dashboard">
+
+            <div class="planner-welcome">
+                <div>
+                    <p class="section-eyebrow">YOUR PERSONAL WORKSPACE</p>
+                    <h2>Plan. Focus. <span>Achieve.</span></h2>
+                    <p>Organize your academic responsibilities in one place.</p>
+                </div>
+                <div class="planner-decoration">✦</div>
+            </div>
+
+            <div class="planner-stats">
+
+                <div class="stat-card">
+                    <span class="stat-label">TOTAL TASKS</span>
+                    <strong id="totalTasks">0</strong>
+                    <span class="stat-description">All activities</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">COMPLETED</span>
+                    <strong id="completedTasks">0</strong>
+                    <span class="stat-description">Finished activities</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">PENDING</span>
+                    <strong id="pendingTasks">0</strong>
+                    <span class="stat-description">Tasks remaining</span>
+                </div>
+
+            </div>
+
+            <div class="planner-workspace">
+
+                <div class="task-form-card">
+                    <p class="section-eyebrow">ADD NEW ACTIVITY</p>
+                    <h3>Create a Task</h3>
+                    <p class="form-description">
+                        Enter an academic activity you want to complete.
+                    </p>
+
+                    <form id="taskForm">
+                        <label for="taskInput">Task Description</label>
+
+                        <input
+                            type="text"
+                            id="taskInput"
+                            placeholder="e.g. Complete COS 106 assignment"
+                            required
+                        >
+
+                        <button type="submit" class="btn btn-primary">
+                            + Add Task
+                        </button>
+                    </form>
+                </div>
+
+                <div class="task-list-card">
+                    <div class="task-list-heading">
+                        <div>
+                            <p class="section-eyebrow">YOUR ACTIVITIES</p>
+                            <h3>Task Overview</h3>
+                        </div>
+                        <span class="task-count" id="taskCount">0 Tasks</span>
+                    </div>
+
+                    <div id="taskList" class="task-list">
+                        <div class="empty-tasks">
+                            <span>✦</span>
+                            <h4>No tasks added yet</h4>
+                            <p>Your academic activities will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="plannerMessage" class="planner-message" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Ayooluwatomiwa E Kaiyewu. All Rights Reserved.</p>
+        <p>Designed and Developed as a COS 106 Term Project.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
